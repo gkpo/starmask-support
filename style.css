@@ -1,0 +1,31 @@
+:root { color-scheme: dark; --accent: #c9beff; --line: #32303a; --muted: #bbb9c6; }
+* { box-sizing: border-box; }
+body { margin: auto; width: min(100% - 40px, 740px); color: #faf9ff; background: #0a090e; font: 1.05rem/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:hover { color: #fff; }
+header, footer, nav { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap; }
+header { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+nav, footer { font-size: .92rem; color: var(--muted); }
+header a { text-decoration: none; color: inherit; }
+[aria-current] { color: var(--accent); }
+.brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -.05em; }
+.brand::before { content: "✦"; color: var(--accent); margin-right: .4em; }
+.hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(320px, 55vw, 430px); margin: 1rem 0; }
+.hero img { position: absolute; z-index: -1; right: 0; width: 54%; height: 100%; object-fit: cover; object-position: center 36%; mask-image: radial-gradient(ellipse at 60% center, black 28%, transparent 72%); }
+.eyebrow { color: var(--muted); font-weight: 600; font-size: .82rem; letter-spacing: .025em; margin: 0 0 .75rem; }
+h1 { margin: 0 0 1.6rem; font-size: clamp(2.9rem, 9.5vw, 5.4rem); line-height: 1.02; letter-spacing: -.065em; }
+em { color: var(--accent); font-family: Georgia, serif; font-weight: 400; }
+h2 { margin: 2rem 0 .4rem; letter-spacing: -.03em; font-size: 1.45rem; line-height: 1.2; }
+p { color: #d3d1db; margin: .65rem 0 1.15rem; }
+details { border-bottom: 1px solid var(--line); }
+details:first-child { border-top: 1px solid var(--line); }
+summary { display: flex; align-items: center; justify-content: space-between; gap: .8rem; cursor: pointer; font-weight: 600; padding: 1.1rem 0; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--accent); font-size: 1.4rem; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { margin-top: 0; max-width: 62ch; }
+strong { color: white; }
+.policy { margin-top: 3rem; max-width: 64ch; }
+.policy h1 + p { font-size: 1.2rem; color: white; }
+footer { margin-top: 3rem; border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; }
+@media (max-width: 480px) { .hero img { width: 63%; opacity: .8; } .hero > div { text-shadow: 0 1px 5px #09090c; } }
